@@ -13,7 +13,7 @@ const Contact = () => {
         setLoading(true);
         setStatus(null);
         try {
-            const response = await axios.post('https://prakash-dev-space.vercel.app/api/contact', data);
+            const response = await axios.post('/api/contact', data);
             setStatus({ type: 'success', message: 'Message sent successfully!' });
             reset();
         } catch (error) {
